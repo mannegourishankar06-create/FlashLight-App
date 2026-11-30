@@ -1,4 +1,8 @@
-# Flashlight (Flutter)
+App link to download: https://github.com/mannegourishankar06-create/FlashLight-App/releases/download/v1.0.0/FlashLite.apk
+
+# Flashlight App
+
+Flashlight App is a Flutter-based mobile application that allows users to easily turn their mobile phone's flashlight ON and OFF. It provides a simple and user-friendly interface for quick access to the device's flashlight.# Flashlight (Flutter)
 
 A simple flashlight app with:
 
